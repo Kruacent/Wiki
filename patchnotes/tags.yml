@@ -37,3 +37,8 @@ features:
   label: Features
   permalink: /features
   description: Other features tag
+
+achievement:
+  label: Achievement
+  permalink: /achievement
+  description: Achievement tag description
