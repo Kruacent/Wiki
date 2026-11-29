@@ -119,7 +119,7 @@ const config = {
           },
           {
             label: 'Succès',
-            to: '/SAF',
+            to: 'https://teamcroissant.fr',
           },
           {
             label: 'Patchnotes',
