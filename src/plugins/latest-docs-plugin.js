@@ -35,7 +35,10 @@ module.exports = function (context, options) {
 
         return {
           title: data.title || 'Sans titre',
-          link: '/' + file.replace(/\.(md|mdx)$/, '').replace('/index', ''),
+          link:
+            typeof data.slug === 'string' && data.slug.startsWith('/')
+              ? '/docs' + data.slug
+              : '/' + file.replace(/\.(md|mdx)$/, '').replace('/index', ''),
           excerpt: data.description || 'Aucune description disponible.',
           date: new Date(data.date).toISOString(),
           category,

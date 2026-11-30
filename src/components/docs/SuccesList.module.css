@@ -1,0 +1,4 @@
+/* Les lignes de succès ne sont pas des liens : pas de survol qui colore le nom. */
+.ligne:hover {
+  background: transparent;
+}

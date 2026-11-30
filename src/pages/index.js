@@ -15,6 +15,7 @@ const CATEGORIES = [
   { key: 'global-event', title: 'Global Events', text: 'La règle spéciale tirée au début de chaque partie.', to: '/docs/articles/global-events' },
   { key: 'map', title: 'Map', text: 'Pannes du Site, installations et Gambling Room.', to: '/docs/articles/map' },
   { key: 'miscellaneous', title: 'Miscellaneous', text: 'Pièces, SCP-914, renforts, paramètres et le reste.', to: '/docs/articles/miscelanious' },
+  { key: 'succes', title: 'Succès', text: 'Les défis du serveur et comment les débloquer.', to: '/docs/articles/succes' },
   { key: 'lore', title: 'Lore', text: 'Le personnel du Site et ses rapports d’incident.', to: '/docs/articles/lore' },
 ];
 
