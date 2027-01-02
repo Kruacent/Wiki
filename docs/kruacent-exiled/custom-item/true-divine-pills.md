@@ -13,6 +13,7 @@ sidebar_custom_props:
 
 import SCPImage from '@site/src/components/docs/SCPImage.tsx'
 import ACSHeader from '@site/src/components/docs/ACSHeader.tsx'
+import Sons from '@site/src/components/docs/Sons';
 import TruePillsItem from '@site/static/img/doc/TrueDivinePills.jpg'
 
 <ACSHeader 
@@ -82,6 +83,11 @@ Une fois mangée (Clic Gauche) :
     * Si vous êtes **MTF** ➔ Ils deviennent **NTF Private**.
     * Si vous êtes **Chaos** ➔ Ils deviennent **Chaos Rifleman**.
 4.  **Bilan :** un message vous indique combien de joueurs vous avez ramenés (*« Tu as fait réapparaître 12 »*). La pilule disparaît, une seule utilisation.
+5.  **Annonce :** un son prévient **tous les joueurs du serveur**, où qu'ils soient.
+
+<Sons titre="Le son" sons={[
+  { src: '/audio/true-divine-pills.ogg', nom: "Résurrection de masse", quand: "Quelqu'un vient d'utiliser des True Divine Pills. Tout le serveur l'entend" },
+]} />
 
 ---
 

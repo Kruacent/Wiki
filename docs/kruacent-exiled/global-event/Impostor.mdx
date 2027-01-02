@@ -8,6 +8,7 @@ weight: 2
 ---
 
 import { GlobalEventStats } from '@site/src/components/docs/EventStats';
+import Sons from '@site/src/components/docs/Sons';
 
 # Impostor
 
@@ -27,6 +28,11 @@ Le Scientifique qui vous fait coucou au bout du couloir ? C'est peut-être un Cl
 | **Humains** | Prennent l'apparence et le pseudo d'un autre humain |
 | **SCP** | Un SCP se déguise en humain |
 | **Ce qui ne change pas** | Le vrai rôle, le camp, la vie et l'équipement |
+| **Signal** | Un son prévient chaque humain quand son apparence change |
+
+<Sons titre="Le son" sons={[
+  { src: '/audio/impostor-changement.ogg', nom: "Changement de tête", quand: "Vous venez de prendre l'apparence d'un autre humain" },
+]} />
 
 ## Conseils
 

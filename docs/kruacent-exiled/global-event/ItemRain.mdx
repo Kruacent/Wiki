@@ -1,7 +1,7 @@
 ---
 title: ItemRain
 description: Il pleut des items !!
-date: 2026-11-21
+date: 2026-12-15
 keywords: [objet, item, pluie, aléatoire, loot]
 impact: Medium
 weight: 1
@@ -13,7 +13,7 @@ import { GlobalEventStats } from '@site/src/components/docs/EventStats';
 
 # ItemRain
 
-Toutes les deux minutes, des objets apparaissent un peu partout dans la facilité : armes, soins, cartes, munitions, SCP… Tout peut tomber, sauf les armes vraiment trop puissantes. Une salle que vous avez fouillée il y a cinq minutes peut très bien cacher un nouveau cadeau.
+Toutes les 1 min 30, **50 objets** apparaissent un peu partout dans la facilité : armes, soins, cartes, munitions, SCP, et même des [objets personnalisés](/docs/articles/CustomItem). Tout peut tomber, sauf les armes vraiment trop puissantes. Une salle que vous avez fouillée il y a cinq minutes peut très bien cacher un nouveau cadeau.
 
 ## En bref
 
@@ -23,14 +23,14 @@ Toutes les deux minutes, des objets apparaissent un peu partout dans la facilit�
 
 | | |
 | :--- | :--- |
-| **Fréquence** | Toutes les 2 minutes |
-| **Combien** | 5 objets à chaque fois, dans des salles au hasard |
-| **Quoi** | N'importe quel objet, sauf les plus puissants |
+| **Fréquence** | Toutes les 1 min 30 (90 secondes) |
+| **Combien** | 50 objets à chaque fois, dans des salles au hasard |
+| **Objets personnalisés** | Chaque objet a **25 %** de chances d'être un objet personnalisé de rareté Basique, Bon ou Épique. Les Légendaires et les Exotiques ne tombent jamais |
+| **Le reste** | N'importe quel objet du jeu, sauf les plus puissants (Micro H.I.D., Jailbird, 3-X Particle Disruptor, SCP-127) |
 
 ## Conseils
 
 - Repassez dans les salles déjà fouillées.
-- Les SCP n'ont pas besoin d'objets, mais les humains si : la partie risque de durer plus longtemps.
 
 ## Rapport d'incident
 

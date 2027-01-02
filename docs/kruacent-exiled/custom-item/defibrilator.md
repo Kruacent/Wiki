@@ -17,6 +17,7 @@ import SCPVideo from '@site/src/components/docs/SCPVideo.tsx'
 import DefibrilatorItem from '@site/static/img/doc/defibrillator.jpg'
 import DefibrilatorAction from '@site/static/video/DefibrillatorUse.mp4'
 import SpawnRule from '@site/src/components/docs/SpawnRule';
+import Sons from '@site/src/components/docs/Sons';
 
 <ACSHeader 
   item="SCP-1041-KR" 
@@ -72,7 +73,7 @@ L'utilisation de cet objet nécessite de **viser un corps au sol**.
 Lors de l'activation :
 1.  Vous devez viser un cadavre situé à **2,5 mètres** au maximum. Sinon, l'objet n'est pas consommé (*Message : "Rapprochez-vous ou visez un cadavre."*).
 2.  Le joueur mort doit être spectateur et être mort depuis **60 secondes** au maximum. Sinon, la réanimation est refusée (*Message : "Mort trop ancienne."*).
-3.  La réanimation dure **1 seconde**. Si vous vous éloignez de plus de 3,5 mètres du corps pendant ce temps, elle échoue et l'objet vous est rendu.
+3.  La réanimation dure **1 seconde**. Si vous vous éloignez de plus de 3,5 mètres du corps pendant ce temps, elle échoue et l'objet vous est rendu. Si vous mourez, elle échoue aussi, et l'objet est perdu.
 
 <SCPVideo 
   src={DefibrilatorAction} 
@@ -80,6 +81,11 @@ Lors de l'activation :
   location="Laboratoire du Micro H.I.D" 
   caption="Le sujet convulse avant la réanimation."
 />
+
+<Sons titre="Les sons" sons={[
+  { src: '/audio/defibrillateur-charge.ogg', nom: "Charge", quand: "La réanimation commence. On l'entend autour du corps" },
+  { src: '/audio/defibrillateur-reanimation.ogg', nom: "Réanimation", quand: "Le joueur revient à la vie" },
+]} />
 
 ### Effets de la Résurrection
 
@@ -97,7 +103,7 @@ Lors de l'activation :
   <div style={{flex: '1', backgroundColor: 'rgba(33, 150, 243, 0.1)', border: '1px solid #2196f3', borderRadius: '8px', padding: '15px'}}>
     <h4 style={{marginTop: 0, color: '#64b5f6'}}>RÔLE CONSERVÉ</h4>
     <p style={{fontSize: '0.9em', margin: 0}}>
-      Le sujet réanimé revient avec <strong>le rôle qu'il avait au moment de sa mort</strong>, mais <strong>sans l'équipement de départ</strong> de ce rôle : ses affaires sont restées sur son cadavre.
+      Le sujet réanimé revient avec <strong>le rôle qu'il avait au moment de sa mort</strong>, rôle personnalisé et capacités compris, mais <strong>sans l'équipement de départ</strong> de ce rôle : ses affaires sont restées sur son cadavre.
     </p>
     <p style={{fontSize: '0.8em', fontStyle: 'italic', marginTop: '5px', color: '#aaa'}}>
       Exemple : Si un Chaos Insurgency réanime un garde mort, ce dernier revient à la vie en tant que garde.

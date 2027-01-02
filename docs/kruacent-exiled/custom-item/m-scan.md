@@ -35,12 +35,12 @@ import SpawnRule from '@site/src/components/docs/SpawnRule';
   type="normal"
 />
 
-Le **M-Scan** est un détecteur de mouvement. On le pose en le **lâchant** au sol : il s'active pour **120 secondes**. Dès qu'un ennemi passe à moins de **3,5 mètres**, son propriétaire reçoit une notification avec le rôle détecté, dans la couleur de ce rôle (par exemple *M-SCAN: Classe-D*).
+Le **M-Scan** est un détecteur de mouvement. On le pose en le **lâchant** au sol : il s'active pour **120 secondes**. Dès que quelqu'un passe à moins de **3,5 mètres**, allié ou ennemi, son propriétaire reçoit une notification avec le rôle détecté, dans la couleur de ce rôle (par exemple *M-SCAN: Classe-D*).
 
 ## Fonctionnement
 
 - Après une détection, il lui faut quelques secondes avant de pouvoir signaler à nouveau.
-- Seuls les joueurs d'un **autre camp** que le propriétaire sont détectés. SCP-106 n'est pas détecté quand il est sous le sol.
+- **Tout le monde** est détecté, **alliés compris**, sauf le propriétaire du capteur. SCP-106 n'est pas détecté quand il est sous le sol.
 - Ramasser le capteur le désactive (*"Scanner récupéré."*). Le reposer relance une batterie complète de 120 secondes.
 - Quand la batterie est vide, le capteur disparaît (*"Scanner: Batterie épuisée."*).
 
@@ -75,6 +75,7 @@ Le capteur est détruit (*"SCANNER DÉTRUIT"*) :
 ## Conseils
 
 - Posez-le dans un couloir de passage derrière vous pour savoir si l'on vous suit.
+- Lisez le rôle affiché avant de paniquer : vos alliés le font sonner aussi. Évitez donc les couloirs où passe toute votre équipe.
 
 ---
 
@@ -82,7 +83,7 @@ Le capteur est détruit (*"SCANNER DÉTRUIT"*) :
 
 Le **M-Scan** est né d'un problème de planning. Pour surveiller tous les couloirs de Light pendant la nuit, il fallait quarante gardes. Le budget en payait douze. Maël a demandé une solution « qui ne réclame ni salaire, ni pause café, ni congés maladie ».
 
-Le Dr. Omer a pris un détecteur de mouvement d'alarme de cuisine, l'a branché sur le réseau radio du Site et l'a mis dans un boîtier qui tient dans la main. On le pose par terre, et pendant deux minutes il surveille le passage : dès qu'un ennemi passe devant, son propriétaire reçoit une alerte avec le rôle de l'intrus.
+Le Dr. Omer a pris un détecteur de mouvement d'alarme de cuisine, l'a branché sur le réseau radio du Site et l'a mis dans un boîtier qui tient dans la main. On le pose par terre, et pendant deux minutes il surveille le passage : dès que quelqu'un passe devant, son propriétaire reçoit une alerte avec le rôle du passant.
 
 Les SCP ont très vite compris le principe. Aujourd'hui, la plupart d'entre eux détruisent le capteur dès qu'ils le repèrent. Le Dr. Omer considère ça comme une preuve que l'objet fonctionne.
 
